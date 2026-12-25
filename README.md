@@ -9,8 +9,8 @@ A small static website I'm building to practise HTML and CSS (EPITA web dev).
 | File         | Page    | Description                                     |
 | ------------ | ------- | ----------------------------------------------- |
 | `index.html` | Home    | Landing page: "What are HTML? CSS? Javascript?" |
-| `a.html`     | About   | About page (work in progress)                   |
-| `c.html`     | Contact | Contact page (work in progress)                 |
+| `about.html` | About   | About page (work in progress)                   |
+| `contact.html` | Contact | Contact page (work in progress)                 |
 | `style.css`  | —       | Shared stylesheet for all pages                 |
 
 Every page shares the same header: the site title, a logo and links to the other pages.
