@@ -4,9 +4,13 @@
   padding: 0;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 h1 {
   color: black;
-  font-size: 50px;
+  font-size: 30px;
   font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
 }
 
@@ -60,4 +64,74 @@ h2 {
   padding: 1px;
   font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
   margin-top: 20px;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.hero h2 {
+  margin: 0 0 10px;
+  font-size: 36px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 24px;
+  background-color: #f2f2f2;
+  border-radius: 10px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+.card h3 {
+  margin-bottom: 8px;
+}
+
+#about {
+  padding: 60px 0;
+}
+
+#contact {
+  padding: 16px 0;
+}
+
+#about h2 {
+  margin-left: 0;
+  font-size: 30px;
+}
+
+#contact h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+/* Footer (contact) */
+.site-footer {
+  background-color: #f2f2f2;
+  border-top: 1px solid #000000;
+}
+
+/* Keep the footer at the bottom of the screen on short pages */
+body {
+  min-height: 110vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  width: 50%;
+  flex: 1;
 }
